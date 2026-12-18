@@ -14,11 +14,14 @@ Também desenvolvo soluções de visão computacional com OpenCV e agentes de IA
 
 ## Projetos
 
-Os projetos do meu portfólio rodam direto no site. Clique numa janela para ver o código.
+Os projetos do meu portfólio rodam direto no [site ↗](https://rafful0.github.io/Rafful0/). Clique numa janela para ver o código.
 
 <p align="center">
   <a href="https://github.com/Rafful0/singLNG_reader"><img src=".github/readme/term-libras.svg" width="49%" alt="Leitor de Libras: MediaPipe, Scikit-learn e Django. Soletra o alfabeto manual pela câmera."></a>
   <a href="frontend/src/projects/digits"><img src=".github/readme/term-digitos.svg" width="49%" alt="Reconhecedor de dígitos: PyTorch, ONNX e MNIST. Desenhe um número e a rede lê a cada traço."></a>
+</p>
+<p align="center">
+  <a href="backend/forecast"><img src=".github/readme/term-previsao.svg" width="49%" alt="Previsão de preços: Chronos-Bolt, ONNX e Django. Prevê ações e cripto com faixa de incerteza."></a>
 </p>
 
 ## Certificações
@@ -43,3 +46,8 @@ Os projetos do meu portfólio rodam direto no site. Clique numa janela para ver 
 ## Contato
 
 [pedro.rafful2@gmail.com](mailto:pedro.rafful2@gmail.com) · [LinkedIn ↗](https://www.linkedin.com/in/pedrorafful) · [Instagram ↗](https://instagram.com/rafful06) · [X ↗](https://x.com/rafful0) · [TikTok ↗](https://tiktok.com/@rafful06)
+
+<details>
+<summary>Rodar este site localmente</summary>
+
+O site é estático (GitHub Pages): React + Vite no `frontend/`. O Django no `backend/` só gera os dados que ele lê — a lista de projetos e as previsões de preço — e o GitHub Actions faz isso todo dia (`.github/workflows/pages.yml`).
