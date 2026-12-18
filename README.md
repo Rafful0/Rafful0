@@ -1,14 +1,45 @@
-# 💫 About Me:
-I’m a developer focused on building scalable, well-architected applications across the full technology stack — from responsive interfaces to robust back-end systems, intelligent automation, and cloud deployment.<br><br>I have designed type-safe, maintainable user interfaces with JavaScript, HTML and CSS, and built reliable server-side systems with Spring Boot. Strong foundation in relational database design using SQL, paired with experience deploying and scaling applications on AWS for secure, cost-efficient infrastructure.<br><br>Right now, im developing projects using applied machine learning: Scikit-learn for predictive modeling and MediaPipe for real-time computer vision applications. Experienced in integrating AI directly into working systems — connecting language models to real tools and data sources through MCP (Model Context Protocol) integrations — to build intelligent agents and automation that extend beyond static predictions into practical, actionable workflows
+<p align="center">
+  <img src=".github/readme/banner.svg" width="100%" alt="Pedro Rafful — Ciência de Dados, Machine Learning e Inteligência Artificial.">
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/rafful06) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/pedro-rafful) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@rafful06) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/rafful0) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pedro.rafful2@gmail.com) 
+## Sobre
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Rafful0&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Rafful0&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Rafful0&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Trabalho entre engenharia de software, ciência de dados e machine learning — de back-ends em Python e Django e modelagem de dados com SQL a modelos preditivos com Scikit-learn e PyTorch, com deploy na Azure Cloud e via TensorFlow Serving.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Também desenvolvo soluções de visão computacional com OpenCV e agentes de IA que usam a Claude API e o MCP para ligar modelos de linguagem a ferramentas e dados reais.
+
+<p align="center">
+  <img src=".github/readme/stack.svg" width="100%" alt="Back-end e dados: Python, Java, Django, SQL. Machine Learning: Scikit-learn, PyTorch, TensorFlow, OpenCV. IA aplicada: Claude API, MCP. Cloud e ferramentas: Azure Cloud, Jupyter, RStudio, Git.">
+</p>
+
+## Projetos
+
+Os projetos do meu portfólio rodam direto no site. Clique numa janela para ver o código.
+
+<p align="center">
+  <a href="https://github.com/Rafful0/singLNG_reader"><img src=".github/readme/term-libras.svg" width="49%" alt="Leitor de Libras: MediaPipe, Scikit-learn e Django. Soletra o alfabeto manual pela câmera."></a>
+  <a href="frontend/src/projects/digits"><img src=".github/readme/term-digitos.svg" width="49%" alt="Reconhecedor de dígitos: PyTorch, ONNX e MNIST. Desenhe um número e a rede lê a cada traço."></a>
+</p>
+
+## Certificações
+
+| Certificação | Emissor | |
+|---|---|---|
+| IBM Data Science Professional Certificate | IBM · Coursera | [Verificar ↗](https://coursera.org/verify/professional-cert/T1WG0P2P08V9) |
+| Machine Learning in Production | DeepLearning.AI · Coursera | [Verificar ↗](https://coursera.org/verify/THBI1IN39TJK) |
+| Building with the Claude API | Claude Academy | [Verificar ↗](https://academy.claude.com/verify/0ae5eb87dd40a45bedf49fe2cd639f14) |
+| GitHub Foundations | GitHub · Microsoft | [Verificar ↗](https://learn.microsoft.com/pt-br/users/pedroraffulpintodacunha-7696/credentials/certification/github-foundations) |
+
+## Números
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Rafful0&show_icons=true&bg_color=f4f2ee&title_color=1e1611&text_color=5c5048&icon_color=1e1611&border_color=dfd9d1&border_radius=14" height="170" alt="Estatísticas do GitHub">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Rafful0&layout=compact&bg_color=f4f2ee&title_color=1e1611&text_color=5c5048&border_color=dfd9d1&border_radius=14" height="170" alt="Linguagens mais usadas">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Rafful0&background=F4F2EE&border=DFD9D1&stroke=DFD9D1&ring=1E1611&fire=1E1611&currStreakNum=1E1611&sideNums=1E1611&currStreakLabel=1E1611&sideLabels=5C5048&dates=5C5048&border_radius=14" alt="Sequência de contribuições">
+</p>
+
+## Contato
+
+[pedro.rafful2@gmail.com](mailto:pedro.rafful2@gmail.com) · [LinkedIn ↗](https://www.linkedin.com/in/pedrorafful) · [Instagram ↗](https://instagram.com/rafful06) · [X ↗](https://x.com/rafful0) · [TikTok ↗](https://tiktok.com/@rafful06)
