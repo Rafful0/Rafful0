@@ -47,4 +47,4 @@ Os projetos rodam direto no meu portfólio, [rafful0.dev ↗](https://rafful0.de
 
 ## Contato
 
-[rafful0.dev ↗](https://rafful0.dev) · [pedro.rafful2@gmail.com](mailto:pedro.rafful2@gmail.com) · [LinkedIn ↗](https://www.linkedin.com/in/pedrorafful) · [Instagram ↗](https://instagram.com/rafful06) · [X ↗](https://x.com/rafful0) · [TikTok ↗](https://tiktok.com/@rafful06)
+[rafful0.dev ↗](https://rafful0.dev) · [pedro.rafful2@gmail.com](mailto:pedro.rafful2@gmail.com) · [LinkedIn ↗](https://www.linkedin.com/in/pedrorafful) · [Instagram ↗](https://instagram.com/rafful06) · [X ↗](https://x.com/rafful0)
